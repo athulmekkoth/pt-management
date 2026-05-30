@@ -1,0 +1,4 @@
+### GET request to get all patient
+DELETE http://localhost:4000/patients/17c32e05-f880-483b-aef9-e0a4736cd962
+
+###

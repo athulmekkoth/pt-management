@@ -1,0 +1,28 @@
+# Maven build output (all services)
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Maven wrapper jar (binary)
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot auto-generated
+HELP.md
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local env / secrets (future-proof)
+.env
+.env.*
+*.local.properties
+application-local.properties
+application-local.yaml
